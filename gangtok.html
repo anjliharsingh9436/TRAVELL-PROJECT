@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gangtok Tourism</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#f8fafc;
+color:#333;
+}
+
+/* Navbar */
+
+nav{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(0,0,0,.5);
+backdrop-filter:blur(8px);
+z-index:1000;
+}
+
+.logo{
+font-size:28px;
+font-weight:700;
+color:#fff;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:25px;
+}
+
+nav ul a{
+color:#fff;
+text-decoration:none;
+font-weight:500;
+}
+
+/* Hero */
+
+.hero{
+height:100vh;
+background:
+linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),
+url("https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1600");
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:#fff;
+padding:20px;
+}
+
+.hero-content h1{
+font-size:4rem;
+margin-bottom:20px;
+}
+
+.hero-content p{
+font-size:1.2rem;
+margin-bottom:30px;
+}
+
+.btn{
+display:inline-block;
+padding:14px 35px;
+background:#16a34a;
+color:white;
+text-decoration:none;
+border-radius:50px;
+}
+
+/* About */
+
+.about{
+padding:90px 8%;
+background:white;
+}
+
+.about-container{
+display:flex;
+gap:50px;
+align-items:center;
+flex-wrap:wrap;
+}
+
+.about-image,
+.about-text{
+flex:1;
+}
+
+.about-image img{
+width:100%;
+border-radius:20px;
+}
+
+.about-text h2{
+font-size:2.5rem;
+color:#16a34a;
+margin-bottom:20px;
+}
+
+.about-text p{
+line-height:1.8;
+}
+
+/* Gallery */
+
+.gallery{
+padding:80px 8%;
+background:#f1f5f9;
+}
+
+.gallery h2{
+text-align:center;
+font-size:2.5rem;
+margin-bottom:40px;
+}
+
+.gallery-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.gallery-grid img{
+width:100%;
+height:250px;
+object-fit:cover;
+border-radius:15px;
+}
+
+/* Booking Form */
+
+.booking{
+padding:80px 8%;
+background:white;
+}
+
+.booking-box{
+max-width:1100px;
+margin:auto;
+background:#fff;
+padding:40px;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(0,0,0,.1);
+}
+
+.booking h2{
+text-align:center;
+margin-bottom:10px;
+color:#16a34a;
+}
+
+.booking p{
+text-align:center;
+margin-bottom:30px;
+}
+
+.form-grid{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:20px;
+}
+
+.form-grid input,
+.form-grid select,
+.form-grid textarea{
+width:100%;
+padding:15px;
+border:1px solid #ddd;
+border-radius:10px;
+}
+
+.full{
+grid-column:1/3;
+}
+
+.book-btn{
+width:100%;
+padding:15px;
+background:#16a34a;
+border:none;
+color:white;
+font-size:18px;
+border-radius:10px;
+cursor:pointer;
+}
+
+/* Footer */
+
+footer{
+background:#0f172a;
+color:white;
+text-align:center;
+padding:30px;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+nav{
+flex-direction:column;
+gap:15px;
+}
+
+.hero-content h1{
+font-size:2.5rem;
+}
+
+.about-container{
+flex-direction:column;
+}
+
+.form-grid{
+grid-template-columns:1fr;
+}
+
+.full{
+grid-column:1;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<nav>
+<div class="logo">Gangtok Tourism</div>
+
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#gallery">Gallery</a></li>
+<li><a href="#booking">Book Tour</a></li>
+</ul>
+</nav>
+
+<section class="hero">
+<div class="hero-content">
+<h1>Welcome To Gangtok</h1>
+<p>Explore the breathtaking beauty of the Himalayas and discover the heart of Sikkim.</p>
+<a href="#about" class="btn">Explore More</a>
+</div>
+</section>
+
+<section class="about" id="about">
+<div class="about-container">
+
+<div class="about-image">
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1000" alt="">
+</div>
+
+<div class="about-text">
+<h2>About Gangtok</h2>
+<p>
+Gangtok, the capital of Sikkim, is famous for its stunning mountain views,
+Buddhist monasteries, clean environment and vibrant culture.
+Visitors enjoy MG Marg, Tsomgo Lake, Nathula Pass, Rumtek Monastery and Himalayan landscapes.
+</p>
+</div>
+
+</div>
+</section>
+
+<section class="gallery" id="gallery">
+<h2>Explore Gangtok</h2>
+
+<div class="gallery-grid">
+<img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=800">
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800">
+<img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800">
+<img src="https://images.unsplash.com/photo-1510798831971-661eb04b3739?w=800">
+</div>
+
+</section>
+
+<section class="booking" id="booking">
+
+<div class="booking-box">
+
+<h2>Book Your Gangtok Tour</h2>
+<p>Fill out the form and our team will contact you soon.</p>
+
+<form class="form-grid">
+
+<input type="text" placeholder="Full Name" required>
+<input type="email" placeholder="Email Address" required>
+
+<input type="tel" placeholder="Phone Number" required>
+<input type="date" required>
+
+<select required>
+<option>Select Package</option>
+<option>Family Package</option>
+<option>Couple Package</option>
+<option>Adventure Package</option>
+</select>
+
+<input type="number" placeholder="Number of Travelers">
+
+<textarea rows="5" class="full" placeholder="Special Requirements"></textarea>
+
+<div class="full">
+<button class="book-btn">Book Now</button>
+</div>
+
+</form>
+
+</div>
+
+</section>
+
+<footer>
+<h3>Gangtok Tourism</h3>
+<p>© 2026 Gangtok Tourism. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>

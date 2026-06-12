@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Testimonials | Mahavir Travels</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f5f7fa;
+    color:#333;
+}
+
+/* Navbar */
+
+.navbar{
+    background:#0f172a;
+    padding:18px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    color:#fff;
+    font-size:28px;
+    font-weight:700;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap:25px;
+}
+
+.nav-links a{
+    color:#fff;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.nav-links a:hover{
+    color:#22c55e;
+}
+
+/* Hero */
+
+.hero{
+    height:50vh;
+    background:
+    linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+    url("https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=1600");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:#fff;
+    padding:20px;
+}
+
+.hero-content h1{
+    font-size:3rem;
+    margin-bottom:15px;
+}
+
+.hero-content p{
+    font-size:1.1rem;
+}
+
+/* Testimonials */
+
+.testimonials{
+    padding:80px 8%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:2.5rem;
+    color:#16a34a;
+    margin-bottom:50px;
+}
+
+.testimonial-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:30px;
+}
+
+.testimonial-card{
+    background:#fff;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.testimonial-card:hover{
+    transform:translateY(-8px);
+}
+
+.testimonial-card img{
+    width:80px;
+    height:80px;
+    border-radius:50%;
+    object-fit:cover;
+    margin-bottom:15px;
+}
+
+.stars{
+    color:#facc15;
+    margin-bottom:15px;
+}
+
+.testimonial-card p{
+    line-height:1.7;
+    margin-bottom:15px;
+}
+
+.testimonial-card h3{
+    color:#16a34a;
+}
+
+/* Stats Section */
+
+.stats{
+    background:#16a34a;
+    color:#fff;
+    padding:70px 8%;
+}
+
+.stats-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:30px;
+    text-align:center;
+}
+
+.stat-box h2{
+    font-size:40px;
+}
+
+.stat-box p{
+    margin-top:10px;
+}
+
+/* CTA */
+
+.cta{
+    padding:80px 8%;
+    text-align:center;
+    background:#fff;
+}
+
+.cta h2{
+    font-size:2.5rem;
+    margin-bottom:20px;
+    color:#16a34a;
+}
+
+.cta p{
+    max-width:700px;
+    margin:auto;
+    margin-bottom:30px;
+}
+
+.btn{
+    display:inline-block;
+    padding:14px 35px;
+    background:#16a34a;
+    color:#fff;
+    text-decoration:none;
+    border-radius:50px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#15803d;
+}
+
+/* Footer */
+
+footer{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+.navbar{
+    flex-direction:column;
+    gap:15px;
+}
+
+.nav-links{
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.hero-content h1{
+    font-size:2.2rem;
+}
+
+.section-title{
+    font-size:2rem;
+}
+
+.cta h2{
+    font-size:2rem;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<nav class="navbar">
+
+<div class="logo">
+Mahavir  Travels
+</div>
+
+<ul class="nav-links">
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About Us</a></li>
+<li><a href="testimonials.html">Testimonials</a></li>
+<li><a href="contact.html">Contact Us</a></li>
+</ul>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-content">
+<h1>What Our Travelers Say</h1>
+<p>Real experiences from our happy customers.</p>
+</div>
+
+</section>
+
+<section class="testimonials">
+
+<h2 class="section-title">
+Customer Reviews
+</h2>
+
+<div class="testimonial-container">
+
+<div class="testimonial-card">
+
+<img src="https://randomuser.me/api/portraits/women/65.jpg" alt="">
+
+<div class="stars">
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+</div>
+
+<p>
+"The Darjeeling tour was amazing. Everything was perfectly arranged and the hotel was excellent."
+</p>
+
+<h3>Priya Sharma</h3>
+
+</div>
+
+<div class="testimonial-card">
+
+<img src="https://randomuser.me/api/portraits/men/45.jpg" alt="">
+
+<div class="stars">
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+</div>
+
+<p>
+"We booked a Gangtok package and had a wonderful experience. Highly recommended!"
+</p>
+
+<h3>Rahul Verma</h3>
+
+</div>
+
+<div class="testimonial-card">
+
+<img src="https://randomuser.me/api/portraits/women/22.jpg" alt="">
+
+<div class="stars">
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+</div>
+
+<p>
+"Digha beach trip was fantastic. Great support and affordable package."
+</p>
+
+<h3>Anjali Singh</h3>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="stats">
+
+<div class="stats-container">
+
+<div class="stat-box">
+<h2>500+</h2>
+<p>Happy Travelers</p>
+</div>
+
+<div class="stat-box">
+<h2>100+</h2>
+<p>Tour Packages</p>
+</div>
+
+<div class="stat-box">
+<h2>50+</h2>
+<p>Destinations</p>
+</div>
+
+<div class="stat-box">
+<h2>4.9★</h2>
+<p>Average Rating</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="cta">
+
+<h2>Ready For Your Next Adventure?</h2>
+
+<p>
+Join hundreds of satisfied travelers and explore amazing destinations with Chandravanshi Travels.
+</p>
+
+<a href="contact.html" class="btn">
+Book Your Tour Now
+</a>
+
+</section>
+
+<footer>
+
+<p>
+© 2026 Mahavir Travels | All Rights Reserved
+</p>
+
+</footer>
+
+</body>
+</html>
