@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Book Your Tour | Mahavir Tour & Travels</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+<link rel="stylesheet"
+href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<header>
+
+<nav class="navbar">
+
+<div class="logo">
+
+<i class="fa-solid fa-plane-departure"></i>
+
+<span>Mahavir Tour & Travels</span>
+
+</div>
+
+<ul class="nav-links">
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="about.html">About</a></li>
+
+<li><a href="packages.html">Packages</a></li>
+
+<li><a href="gallery.html">Gallery</a></li>
+
+<li><a href="reviews.html">Reviews</a></li>
+
+<li><a href="booking.html" class="active">Booking</a></li>
+
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+<div class="menu-btn">
+
+<i class="fas fa-bars"></i>
+
+</div>
+
+</nav>
+
+</header>
+
+<!-- ================= HERO ================= -->
+
+<section class="hero" style="height:70vh;">
+
+<div class="hero-slider">
+
+<div class="slide active">
+
+<img src="images/booking-banner.jpg" alt="Booking">
+
+</div>
+
+</div>
+
+<div class="overlay"></div>
+
+<div class="hero-content">
+
+<h3 data-aos="fade-down">
+
+Book Your Dream Vacation
+
+</h3>
+
+<h1 data-aos="zoom-in">
+
+Tour Booking
+
+</h1>
+
+<p data-aos="fade-up">
+
+Complete the booking form below and we'll contact you shortly.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- ================= BOOKING FORM ================= -->
+
+<section class="contact">
+
+<div class="section-title">
+
+<span>BOOK NOW</span>
+
+<h2>Reserve Your Seat</h2>
+
+<p>
+
+Fill in your details and we'll confirm your booking.
+
+</p>
+
+</div>
+
+<div class="contact-container">
+
+<div class="contact-form">
+
+<form id="bookingForm">
+
+<input
+type="text"
+id="name"
+placeholder="Full Name"
+required>
+
+<input
+type="email"
+id="email"
+placeholder="Email Address"
+required>
+
+<input
+type="tel"
+id="phone"
+placeholder="Phone Number"
+required>
+
+<select id="package" required>
+
+<option value="">Select Tour Package</option>
+
+<option>Darjeeling Tour</option>
+
+<option>Gangtok Tour</option>
+
+<option>Digha Tour</option>
+
+<option>Sundarban Tour</option>
+
+</select>
+
+<input
+type="date"
+id="travelDate"
+required>
+<!-- ================= MORE BOOKING DETAILS ================= -->
+
+<div class="form-row">
+
+    <div class="form-group">
+
+        <label>Number of Adults</label>
+
+        <input
+            type="number"
+            id="adults"
+            min="1"
+            value="2"
+            required>
+
+    </div>
+
+    <div class="form-group">
+
+        <label>Number of Children</label>
+
+        <input
+            type="number"
+            id="children"
+            min="0"
+            value="0">
+
+    </div>
+
+</div>
+
+<div class="form-group">
+
+    <label>Hotel Category</label>
+
+    <select id="hotel">
+
+        <option>Standard (3★)</option>
+
+        <option>Deluxe (4★)</option>
+
+        <option>Luxury (5★)</option>
+
+    </select>
+
+</div>
+
+<div class="form-group">
+
+    <label>Pickup Location</label>
+
+    <input
+        type="text"
+        id="pickup"
+        placeholder="Enter Pickup Location"
+        required>
+
+</div>
+
+<div class="form-group">
+
+    <label>Special Request</label>
+
+    <textarea
+        id="request"
+        rows="5"
+        placeholder="Write any special requirements..."></textarea>
+
+</div>
+
+<button
+    type="submit"
+    class="btn"
+    style="width:100%;">
+
+    <i class="fa-solid fa-paper-plane"></i>
+
+    Confirm Booking
+
+</button>
+
+</form>
+
+</div>
+
+<!-- ================= PRICE SUMMARY ================= -->
+
+<div class="contact-info">
+
+    <h3>
+
+        <i class="fa-solid fa-receipt"></i>
+
+        Booking Summary
+
+    </h3>
+
+    <div class="info-box">
+
+        <p>
+
+            <strong>Package :</strong>
+
+            Any Tour Package
+
+        </p>
+
+        <p>
+
+            <strong>Starting Price :</strong>
+
+            ₹6,499
+
+        </p>
+
+        <p>
+
+            <strong>Hotel :</strong>
+
+            Standard / Deluxe / Luxury
+
+        </p>
+
+        <p>
+
+            <strong>Payment :</strong>
+
+            30% Advance Booking
+
+        </p>
+
+        <p>
+
+            <strong>Support :</strong>
+
+            24×7 Customer Assistance
+
+        </p>
+
+    </div>
+
+    <br>
+
+    <a href="https://wa.me/917033493705"
+       target="_blank"
+       class="btn">
+
+        <i class="fab fa-whatsapp"></i>
+
+        Book via WhatsApp
+
+    </a>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= WHY BOOK WITH US ================= -->
+
+<section class="why-us">
+
+    <div class="section-title">
+
+        <span>WHY CHOOSE US</span>
+
+        <h2>Why Book With Mahavir Tour & Travels?</h2>
+
+    </div>
+
+    <div class="why-container">
+
+        <div class="why-card">
+
+            <i class="fa-solid fa-tags"></i>
+
+            <h3>Best Price Guarantee</h3>
+
+            <p>
+
+                We offer affordable tour packages with premium quality services.
+
+            </p>
+
+        </div>
+
+        <div class="why-card">
+
+            <i class="fa-solid fa-headset"></i>
+
+            <h3>24×7 Support</h3>
+
+            <p>
+
+                Our travel experts are always available to assist you.
+
+            </p>
+
+        </div>
+
+        <div class="why-card">
+
+            <i class="fa-solid fa-shield-halved"></i>
+
+            <h3>Safe & Secure Booking</h3>
+
+            <p>
+
+                Your booking details are protected with complete security.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ================= PAYMENT OPTIONS ================= -->
+
+<section class="packages">
+
+    <div class="section-title">
+
+        <span>PAYMENT OPTIONS</span>
+
+        <h2>Easy & Secure Payment</h2>
+
+        <p>
+            Choose your preferred payment method to confirm your booking.
+        </p>
+
+    </div>
+
+    <div class="package-container">
+
+        <div class="package-card">
+
+            <div class="package-content" style="text-align:center;">
+
+                <i class="fa-solid fa-money-bill-wave"
+                   style="font-size:45px;color:#16a34a;"></i>
+
+                <h3>Cash Payment</h3>
+
+                <p>
+                    Pay at our office or during booking confirmation.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="package-card">
+
+            <div class="package-content" style="text-align:center;">
+
+                <i class="fa-solid fa-building-columns"
+                   style="font-size:45px;color:#2563eb;"></i>
+
+                <h3>Bank Transfer</h3>
+
+                <p>
+                    Secure online transfer to our official bank account.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="package-card">
+
+            <div class="package-content" style="text-align:center;">
+
+                <i class="fa-solid fa-qrcode"
+                   style="font-size:45px;color:#7c3aed;"></i>
+
+                <h3>UPI Payment</h3>
+
+                <p>
+                    Pay instantly using PhonePe, Google Pay, Paytm or any UPI app.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= SPECIAL OFFERS ================= -->
+
+<section class="stats">
+
+    <div class="stat-box">
+
+        <h2>10%</h2>
+
+        <p>Early Booking Discount</p>
+
+    </div>
+
+    <div class="stat-box">
+
+        <h2>Free</h2>
+
+        <p>Travel Consultation</p>
+
+    </div>
+
+    <div class="stat-box">
+
+        <h2>24×7</h2>
+
+        <p>Customer Support</p>
+
+    </div>
+
+    <div class="stat-box">
+
+        <h2>100%</h2>
+
+        <p>Safe Booking</p>
+
+    </div>
+
+</section>
+
+<!-- ================= TERMS ================= -->
+
+<section class="about">
+
+    <div class="section-title">
+
+        <span>BOOKING TERMS</span>
+
+        <h2>Terms & Conditions</h2>
+
+    </div>
+
+    <div class="about-container">
+
+        <div>
+
+            <ul style="line-height:2;">
+
+                <li>✔ 30% advance payment is required.</li>
+
+                <li>✔ Carry a valid Government ID during travel.</li>
+
+                <li>✔ Hotel check-in/check-out depends on hotel policy.</li>
+
+                <li>✔ Cancellation charges may apply.</li>
+
+                <li>✔ Prices may change during peak season.</li>
+
+                <li>✔ Weather conditions may affect sightseeing.</li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= CUSTOMER REVIEWS ================= -->
+
+<section class="testimonials">
+
+    <div class="section-title">
+
+        <span>TRAVELER REVIEWS</span>
+
+        <h2>What Our Customers Say</h2>
+
+    </div>
+
+    <div class="testimonial-container">
+
+        <div class="testimonial-card">
+
+            <img src="images/user1.jpg" alt="Customer">
+
+            <h3>Rahul Sharma</h3>
+
+            <div class="stars">★★★★★</div>
+
+            <p>
+                Excellent booking experience. Everything was smooth and professional.
+            </p>
+
+        </div>
+
+        <div class="testimonial-card">
+
+            <img src="images/user2.jpg" alt="Customer">
+
+            <h3>Priya Verma</h3>
+
+            <div class="stars">★★★★★</div>
+
+            <p>
+                Affordable package with excellent hotel and transport service.
+            </p>
+
+        </div>
+
+        <div class="testimonial-card">
+
+            <img src="images/user3.jpg" alt="Customer">
+
+            <h3>Amit Das</h3>
+
+            <div class="stars">★★★★★</div>
+
+            <p>
+                Very friendly staff. Highly recommended for family trips.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= FINAL CTA ================= -->
+
+<section class="cta">
+
+    <div class="cta-content">
+
+        <h2>Let's Plan Your Next Journey</h2>
+
+        <p>
+
+            Book today and enjoy unforgettable travel experiences with
+            Mahavir Tour & Travels.
+
+        </p>
+
+        <a href="contact.html" class="btn">
+
+            Contact Us
+
+        </a>
+
+    </div>
+
+</section>
+<!-- ================= GOOGLE MAP ================= -->
+
+<section style="padding:0 8% 80px;">
+
+    <div class="section-title">
+
+        <span>OUR LOCATION</span>
+
+        <h2>Visit Our Office</h2>
+
+        <p>Feel free to visit us or contact us anytime.</p>
+
+    </div>
+
+    <iframe
+        src="https://www.google.com/maps/embed?pb="
+        width="100%"
+        height="400"
+        style="border:0; border-radius:20px;"
+        allowfullscreen=""
+        loading="lazy">
+    </iframe>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <div class="footer-container">
+
+        <div class="footer-box">
+
+            <h2>Mahavir Tour & Travels</h2>
+
+            <p>
+                We make your travel dreams come true with affordable,
+                comfortable and memorable tour packages across India.
+            </p>
+
+        </div>
+
+        <div class="footer-box">
+
+            <h3>Quick Links</h3>
+
+            <ul>
+
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="packages.html">Packages</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="booking.html">Booking</a></li>
+                <li><a href="contact.html">Contact</a></li>
+
+            </ul>
+
+        </div>
+
+        <div class="footer-box">
+
+            <h3>Contact Info</h3>
+
+            <p><i class="fa-solid fa-phone"></i> +91 7033493705</p>
+
+            <p><i class="fa-solid fa-envelope"></i> info@mahavirtravels.com</p>
+
+            <p><i class="fa-solid fa-location-dot"></i> Kolkata, West Bengal</p>
+
+            <a href="https://wa.me/917033493705"
+               class="btn-small"
+               target="_blank">
+
+                <i class="fab fa-whatsapp"></i>
+                WhatsApp Us
+
+            </a>
+
+        </div>
+
+    </div>
+
+    <div class="copyright">
+
+        © 2026 Mahavir Tour & Travels. All Rights Reserved.
+
+    </div>
+
+</footer>
+
+<!-- ================= AOS ================= -->
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<script>
+AOS.init({
+    duration:1000,
+    once:true
+});
+</script>
+
+<!-- ================= BOOKING FORM SCRIPT ================= -->
+
+<script>
+
+document.getElementById("bookingForm").addEventListener("submit",function(e){
+
+    e.preventDefault();
+
+    const name=document.getElementById("name").value;
+    const phone=document.getElementById("phone").value;
+    const tour=document.getElementById("package").value;
+    const date=document.getElementById("travelDate").value;
+    const adults=document.getElementById("adults").value;
+    const children=document.getElementById("children").value;
+    const hotel=document.getElementById("hotel").value;
+    const pickup=document.getElementById("pickup").value;
+    const request=document.getElementById("request").value;
+
+    const message=
+`*New Tour Booking*
+
+👤 Name : ${name}
+📞 Phone : ${phone}
+📍 Package : ${tour}
+📅 Date : ${date}
+👨 Adults : ${adults}
+👶 Children : ${children}
+🏨 Hotel : ${hotel}
+🚖 Pickup : ${pickup}
+📝 Request : ${request}`;
+
+    window.open(
+        "https://wa.me/917033493705?text="+encodeURIComponent(message),
+        "_blank"
+    );
+
+    alert("Booking request sent successfully!");
+
+    this.reset();
+
+});
+
+</script>
+
+<script src="script.js"></script>
+
+</body>
+</html>

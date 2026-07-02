@@ -1,396 +1,806 @@
 <!DOCTYPE html>
-
 <html lang="en">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Darjeeling Tourism</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <title>Darjeeling Tour Package | Mahavir Tour & Travels</title>
 
-<style>
+    <meta name="description"
+        content="Explore the beautiful hills of Darjeeling with Mahavir Tour & Travels. Affordable 5 Days Darjeeling Tour Package with hotel, sightseeing and transport.">
 
-*{
-margin:0;
-padding:0;
-box-sizing:border-box;
-font-family:'Poppins',sans-serif;
-scroll-behavior:smooth;
-}
+    <link rel="icon" href="images/favicon.png">
 
-body{
-background:#f8fafc;
-color:#333;
-}
+    <link rel="stylesheet" href="style.css">
 
-/* Navbar */
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 
-nav{
-position:fixed;
-top:0;
-left:0;
-width:100%;
-padding:20px 8%;
-display:flex;
-justify-content:space-between;
-align-items:center;
-background:rgba(0,0,0,.5);
-backdrop-filter:blur(8px);
-z-index:1000;
-}
-
-.logo{
-font-size:28px;
-font-weight:700;
-color:#fff;
-}
-
-nav ul{
-display:flex;
-list-style:none;
-gap:25px;
-}
-
-nav ul a{
-color:#fff;
-text-decoration:none;
-font-weight:500;
-}
-
-/* Hero */
-
-.hero{
-height:100vh;
-background:
-linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),
-url("https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1600");
-background-size:cover;
-background-position:center;
-display:flex;
-justify-content:center;
-align-items:center;
-text-align:center;
-color:#fff;
-padding:20px;
-}
-
-.hero-content h1{
-font-size:4rem;
-margin-bottom:20px;
-}
-
-.hero-content p{
-font-size:1.2rem;
-margin-bottom:30px;
-max-width:700px;
-}
-
-.btn{
-display:inline-block;
-padding:14px 35px;
-background:#16a34a;
-color:white;
-text-decoration:none;
-border-radius:50px;
-}
-
-/* About */
-
-.about{
-padding:90px 8%;
-background:white;
-}
-
-.about-container{
-display:flex;
-gap:50px;
-align-items:center;
-flex-wrap:wrap;
-}
-
-.about-image,
-.about-text{
-flex:1;
-}
-
-.about-image img{
-width:100%;
-border-radius:20px;
-}
-
-.about-text h2{
-font-size:2.5rem;
-color:#16a34a;
-margin-bottom:20px;
-}
-
-.about-text p{
-line-height:1.8;
-}
-
-/* Attractions */
-
-.attractions{
-padding:80px 8%;
-background:#f1f5f9;
-}
-
-.section-title{
-text-align:center;
-font-size:2.5rem;
-margin-bottom:40px;
-color:#16a34a;
-}
-
-.cards{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-gap:25px;
-}
-
-.card{
-background:white;
-border-radius:15px;
-overflow:hidden;
-box-shadow:0 5px 15px rgba(0,0,0,.1);
-}
-
-.card img{
-width:100%;
-height:220px;
-object-fit:cover;
-}
-
-.card h3{
-padding:15px;
-}
-
-.card p{
-padding:0 15px 20px;
-}
-
-/* Gallery */
-
-.gallery{
-padding:80px 8%;
-background:white;
-}
-
-.gallery-grid{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-gap:20px;
-}
-
-.gallery-grid img{
-width:100%;
-height:250px;
-object-fit:cover;
-border-radius:15px;
-}
-
-/* Booking Form */
-
-.booking{
-padding:80px 8%;
-background:#f1f5f9;
-}
-
-.booking-box{
-max-width:1100px;
-margin:auto;
-background:#fff;
-padding:40px;
-border-radius:20px;
-box-shadow:0 10px 30px rgba(0,0,0,.1);
-}
-
-.form-grid{
-display:grid;
-grid-template-columns:repeat(2,1fr);
-gap:20px;
-}
-
-.form-grid input,
-.form-grid select,
-.form-grid textarea{
-width:100%;
-padding:15px;
-border:1px solid #ddd;
-border-radius:10px;
-}
-
-.full{
-grid-column:1/3;
-}
-
-.book-btn{
-width:100%;
-padding:15px;
-background:#16a34a;
-border:none;
-color:white;
-font-size:18px;
-border-radius:10px;
-cursor:pointer;
-}
-
-/* Footer */
-
-footer{
-background:#0f172a;
-color:white;
-text-align:center;
-padding:30px;
-}
-
-/* Responsive */
-
-@media(max-width:768px){
-
-nav{
-flex-direction:column;
-gap:15px;
-}
-
-.hero-content h1{
-font-size:2.5rem;
-}
-
-.about-container{
-flex-direction:column;
-}
-
-.form-grid{
-grid-template-columns:1fr;
-}
-
-.full{
-grid-column:1;
-}
-
-}
-
-</style>
+    <link rel="stylesheet"
+        href="https://unpkg.com/aos@2.3.4/dist/aos.css">
 
 </head>
+
 <body>
 
-<nav>
-<div class="logo">Darjeeling Tourism</div>
+<!-- ================= NAVBAR ================= -->
 
-<ul>
-<li><a href="#">Home</a></li>
-<li><a href="#about">About</a></li>
-<li><a href="#places">Places</a></li>
-<li><a href="#booking">Book Tour</a></li>
-</ul>
-</nav>
+<header>
 
-<section class="hero">
-<div class="hero-content">
-<h1>Welcome To Darjeeling</h1>
-<p>
-Experience the Queen of Hills with breathtaking views of Kanchenjunga, tea gardens and the famous toy train.
-</p>
-<a href="#about" class="btn">Explore More</a>
-</div>
-</section>
+    <nav class="navbar">
 
-<section class="about" id="about">
-<div class="about-container">
+        <div class="logo">
+            <i class="fa-solid fa-plane-departure"></i>
+            <span>Mahavir Tour & Travels</span>
+        </div>
 
-<div class="about-image">
-<img src="https://images.unsplash.com/photo-1510798831971-661eb04b3739?w=1000" alt="">
-</div>
+        <ul class="nav-links">
 
-<div class="about-text">
-<h2>About Darjeeling</h2>
-<p>
-Darjeeling is a beautiful hill station in West Bengal, known for its tea estates, Himalayan views, Tiger Hill sunrise, Batasia Loop and the UNESCO World Heritage Toy Train.
-</p>
-</div>
+            <li><a href="index.html">Home</a></li>
 
-</div>
-</section>
+            <li><a href="about.html">About</a></li>
 
-<section class="attractions" id="places">
-<h2 class="section-title">Top Attractions</h2>
+            <li><a href="packages.html" class="active">Packages</a></li>
 
-<div class="cards">
+            <li><a href="gallery.html">Gallery</a></li>
 
-<div class="card">
-<img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800">
-<h3>Tiger Hill</h3>
-<p>Famous for stunning sunrise views of Kanchenjunga.</p>
-</div>
+            <li><a href="reviews.html">Reviews</a></li>
 
-<div class="card">
-<img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=800">
-<h3>Batasia Loop</h3>
-<p>Scenic railway loop with panoramic mountain views.</p>
-</div>
+            <li><a href="contact.html">Contact</a></li>
 
-<div class="card">
-<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800">
-<h3>Tea Gardens</h3>
-<p>World-famous tea plantations and lush greenery.</p>
-</div>
+        </ul>
 
-</div>
-</section>
+        <div class="menu-btn">
+            <i class="fas fa-bars"></i>
+        </div>
 
-<section class="gallery">
-<h2 class="section-title">Darjeeling Gallery</h2>
+    </nav>
 
-<div class="gallery-grid">
-<img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800">
-<img src="https://images.unsplash.com/photo-1510798831971-661eb04b3739?w=800">
-<img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=800">
-<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800">
-</div>
-</section>
+</header>
 
-<section class="booking" id="booking">
+<!-- ================= HERO ================= -->
 
-<div class="booking-box">
+<section class="hero" style="height:80vh;">
 
-<h2 class="section-title">Book Your Darjeeling Tour</h2>
+    <div class="hero-slider">
 
-<form class="form-grid">
+        <div class="slide active">
 
-<input type="text" placeholder="Full Name" required>
-<input type="email" placeholder="Email Address" required>
+            <img src="images/images/darjeeling-banner.jpg" alt="Darjeeling">
 
-<input type="tel" placeholder="Phone Number" required>
-<input type="date" required>
+        </div>
 
-<select required>
-<option>Select Package</option>
-<option>Family Package</option>
-<option>Couple Package</option>
-<option>Honeymoon Package</option>
-<option>Adventure Package</option>
-</select>
+    </div>
 
-<input type="number" placeholder="Number of Travelers">
+    <div class="overlay"></div>
 
-<textarea rows="5" class="full" placeholder="Special Requirements"></textarea>
+    <div class="hero-content">
 
-<div class="full">
-<button class="book-btn">Book Now</button>
-</div>
+        <h3 data-aos="fade-down">
+            Welcome To The Queen of Hills
+        </h3>
 
-</form>
+        <h1 data-aos="zoom-in">
+            Darjeeling Tour Package
+        </h1>
 
-</div>
+        <p data-aos="fade-up">
+
+            Enjoy breathtaking mountain views, Toy Train,
+            Tea Gardens, Tiger Hill Sunrise,
+            Himalayan beauty and unforgettable memories.
+
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#overview" class="btn">
+
+                Explore Package
+
+            </a>
+
+            <a href="contact.html" class="btn btn-outline">
+
+                Book Now
+
+            </a>
+
+        </div>
+
+    </div>
 
 </section>
+
+<!-- ================= TOUR OVERVIEW ================= -->
+
+<section id="overview">
+
+    <div class="section-title" data-aos="fade-up">
+
+        <span>PACKAGE OVERVIEW</span>
+
+        <h2>Darjeeling Special Tour</h2>
+
+        <p>
+
+            Discover the magical beauty of Darjeeling with our
+            carefully designed 5 Days / 4 Nights Tour Package.
+
+        </p>
+
+    </div>
+
+    <div class="about-container">
+
+        <div data-aos="fade-right">
+
+            <img src="images/images/darjeeling.jpg"
+                 alt="Darjeeling"
+                 style="border-radius:20px;">
+
+        </div>
+
+        <div data-aos="fade-left">
+
+            <h3 style="margin-bottom:20px;">
+
+                Why Choose This Package?
+
+            </h3>
+
+            <p>
+
+                This package is specially designed for families,
+                couples and friends who want to explore the
+                beauty of Darjeeling in a comfortable and affordable way.
+
+            </p>
+
+            <br>
+
+            <p>
+
+                Experience the famous Toy Train, Tiger Hill Sunrise,
+                Peace Pagoda, Tea Gardens, Himalayan Mountaineering Institute,
+                Japanese Temple and many more attractions.
+
+            </p>
+
+            <br>
+
+            <div class="package-info">
+
+                <span>
+
+                    <i class="fa-solid fa-clock"></i>
+
+                    5 Days / 4 Nights
+
+                </span>
+
+                <span>
+
+                    <i class="fa-solid fa-user-group"></i>
+
+                    Family & Couples
+
+                </span>
+
+            </div>
+
+            <br>
+
+            <h3 style="color:green;">
+
+                Starting From ₹12,999 / Person
+
+            </h3>
+
+            <br>
+
+            <a href="contact.html" class="btn">
+
+                Book This Tour
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ================= TOUR HIGHLIGHTS ================= -->
+
+<section class="why-us">
+
+    <div class="section-title" data-aos="fade-up">
+
+        <span>TOUR HIGHLIGHTS</span>
+
+        <h2>What You'll Experience</h2>
+
+        <p>
+            Explore the best attractions of Darjeeling during your unforgettable journey.
+        </p>
+
+    </div>
+
+    <div class="why-container">
+
+        <div class="why-card" data-aos="zoom-in">
+            <i class="fa-solid fa-mountain-sun"></i>
+            <h3>Tiger Hill Sunrise</h3>
+            <p>
+                Witness the breathtaking sunrise over Mt. Kanchenjunga from the famous Tiger Hill.
+            </p>
+        </div>
+
+        <div class="why-card" data-aos="zoom-in" data-aos-delay="100">
+            <i class="fa-solid fa-train"></i>
+            <h3>Toy Train Ride</h3>
+            <p>
+                Enjoy the UNESCO World Heritage Darjeeling Himalayan Railway experience.
+            </p>
+        </div>
+
+        <div class="why-card" data-aos="zoom-in" data-aos-delay="200">
+            <i class="fa-solid fa-leaf"></i>
+            <h3>Tea Gardens</h3>
+            <p>
+                Walk through beautiful tea gardens and learn about world-famous Darjeeling Tea.
+            </p>
+        </div>
+
+        <div class="why-card" data-aos="zoom-in" data-aos-delay="300">
+            <i class="fa-solid fa-camera"></i>
+            <h3>Beautiful Sightseeing</h3>
+            <p>
+                Visit monasteries, Peace Pagoda, Batasia Loop and many scenic viewpoints.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= TOUR ITINERARY ================= -->
+
+<section class="packages">
+
+    <div class="section-title" data-aos="fade-up">
+
+        <span>DAY WISE PLAN</span>
+
+        <h2>5 Days Tour Itinerary</h2>
+
+        <p>
+            Carefully planned schedule for a comfortable and memorable trip.
+        </p>
+
+    </div>
+
+    <div class="package-container">
+
+        <!-- DAY 1 -->
+
+        <div class="package-card" data-aos="fade-up">
+
+            <div class="package-content">
+
+                <h3>Day 1</h3>
+
+                <p>
+                    Arrival at NJP Railway Station / Bagdogra Airport.
+                    Meet our representative and transfer to Darjeeling.
+                    Check-in at hotel and enjoy the evening at Mall Road.
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- DAY 2 -->
+
+        <div class="package-card" data-aos="fade-up" data-aos-delay="100">
+
+            <div class="package-content">
+
+                <h3>Day 2</h3>
+
+                <p>
+                    Early morning visit to Tiger Hill Sunrise.
+                    Explore Ghoom Monastery,
+                    Batasia Loop,
+                    Himalayan Mountaineering Institute,
+                    Tea Garden and Zoo.
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- DAY 3 -->
+
+        <div class="package-card" data-aos="fade-up" data-aos-delay="200">
+
+            <div class="package-content">
+
+                <h3>Day 3</h3>
+
+                <p>
+                    Visit Japanese Temple,
+                    Peace Pagoda,
+                    Ropeway,
+                    Rock Garden,
+                    and enjoy local shopping in the evening.
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- DAY 4 -->
+
+        <div class="package-card" data-aos="fade-up" data-aos-delay="300">
+
+            <div class="package-content">
+
+                <h3>Day 4</h3>
+
+                <p>
+                    Enjoy a Toy Train ride (optional),
+                    explore local markets,
+                    relax with Himalayan views and free leisure time.
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- DAY 5 -->
+
+        <div class="package-card" data-aos="fade-up" data-aos-delay="400">
+
+            <div class="package-content">
+
+                <h3>Day 5</h3>
+
+                <p>
+                    Breakfast at hotel.
+                    Check-out and transfer to NJP Railway Station
+                    or Bagdogra Airport with beautiful memories.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ================= PACKAGE DETAILS ================= -->
+
+<section class="about">
+
+    <div class="section-title" data-aos="fade-up">
+
+        <span>PACKAGE DETAILS</span>
+
+        <h2>What's Included & Excluded</h2>
+
+        <p>
+            Know everything that's included in your Darjeeling tour package.
+        </p>
+
+    </div>
+
+    <div class="about-container">
+
+        <!-- INCLUDED -->
+
+        <div data-aos="fade-right">
+
+            <h3 style="color:#16a34a; margin-bottom:20px;">
+                <i class="fa-solid fa-circle-check"></i>
+                Package Includes
+            </h3>
+
+            <ul style="line-height:2; list-style:none;">
+
+                <li>✅ 4 Nights Hotel Accommodation</li>
+
+                <li>✅ Daily Breakfast & Dinner</li>
+
+                <li>✅ Private Sightseeing Vehicle</li>
+
+                <li>✅ NJP / Bagdogra Pickup & Drop</li>
+
+                <li>✅ Experienced Driver</li>
+
+                <li>✅ All Parking Charges</li>
+
+                <li>✅ Toll Taxes Included</li>
+
+                <li>✅ Tour Assistance 24×7</li>
+
+            </ul>
+
+        </div>
+
+        <!-- EXCLUDED -->
+
+        <div data-aos="fade-left">
+
+            <h3 style="color:#dc2626; margin-bottom:20px;">
+                <i class="fa-solid fa-circle-xmark"></i>
+                Package Excludes
+            </h3>
+
+            <ul style="line-height:2; list-style:none;">
+
+                <li>❌ Air / Train Tickets</li>
+
+                <li>❌ Lunch</li>
+
+                <li>❌ Toy Train Ticket</li>
+
+                <li>❌ Entry Fees</li>
+
+                <li>❌ Personal Expenses</li>
+
+                <li>❌ Travel Insurance</li>
+
+                <li>❌ Camera Charges</li>
+
+                <li>❌ Anything not mentioned above</li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= PRICING ================= -->
+
+<section class="stats">
+
+    <div class="stat-box">
+
+        <h2>₹12,999</h2>
+
+        <p>Per Person</p>
+
+    </div>
+
+    <div class="stat-box">
+
+        <h2>5 Days</h2>
+
+        <p>Tour Duration</p>
+
+    </div>
+
+    <div class="stat-box">
+
+        <h2>4 Nights</h2>
+
+        <p>Hotel Stay</p>
+
+    </div>
+
+    <div class="stat-box">
+
+        <h2>24×7</h2>
+
+        <p>Travel Support</p>
+
+    </div>
+
+</section>
+
+<!-- ================= BOOK NOW ================= -->
+
+<section class="cta">
+
+    <div class="cta-content">
+
+        <h2>Book Your Dream Trip Today!</h2>
+
+        <p>
+            Limited seats available. Reserve your Darjeeling Tour Package now and create unforgettable memories.
+        </p>
+
+        <div style="margin-top:30px;">
+
+            <a href="contact.html" class="btn">
+
+                <i class="fa-solid fa-calendar-check"></i>
+
+                Book Now
+
+            </a>
+
+            <a href="https://wa.me/917033493705"
+               target="_blank"
+               class="btn btn-outline"
+               style="margin-left:15px;">
+
+                <i class="fab fa-whatsapp"></i>
+
+                WhatsApp Us
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ================= FAQ SECTION ================= -->
+
+<section class="about">
+
+    <div class="section-title" data-aos="fade-up">
+
+        <span>FREQUENTLY ASKED QUESTIONS</span>
+
+        <h2>Frequently Asked Questions</h2>
+
+        <p>Everything you need to know before booking.</p>
+
+    </div>
+
+    <div class="faq-container">
+
+        <div class="why-card" data-aos="fade-up">
+            <h3>❓ What is the duration of this package?</h3>
+            <p>The package duration is 5 Days and 4 Nights.</p>
+        </div>
+
+        <div class="why-card" data-aos="fade-up" data-aos-delay="100">
+            <h3>❓ Are hotel charges included?</h3>
+            <p>Yes, hotel accommodation with breakfast and dinner is included.</p>
+        </div>
+
+        <div class="why-card" data-aos="fade-up" data-aos-delay="200">
+            <h3>❓ Is transportation included?</h3>
+            <p>Yes, pickup, drop and sightseeing transportation are included.</p>
+        </div>
+
+        <div class="why-card" data-aos="fade-up" data-aos-delay="300">
+            <h3>❓ Can I customize this package?</h3>
+            <p>Yes, we can customize the itinerary according to your requirements.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= CUSTOMER REVIEWS ================= -->
+
+<section class="testimonials">
+
+    <div class="section-title">
+
+        <span>OUR HAPPY TRAVELERS</span>
+
+        <h2>Customer Reviews</h2>
+
+    </div>
+
+    <div class="testimonial-container">
+
+        <div class="testimonial-card">
+
+            <img src="images/images/user1.jpg" alt="Customer">
+
+            <h3>Rahul Sharma</h3>
+
+            <div class="stars">★★★★★</div>
+
+            <p>
+                Amazing experience! Everything was perfectly organized.
+                Highly recommended.
+            </p>
+
+        </div>
+
+        <div class="testimonial-card">
+
+            <img src="images/images/user2.jpg" alt="Customer">
+
+            <h3>Priya Singh</h3>
+
+            <div class="stars">★★★★★</div>
+
+            <p>
+                Excellent hotels, friendly staff and beautiful sightseeing.
+            </p>
+
+        </div>
+
+        <div class="testimonial-card">
+
+            <img src="images/images/user3.jpg" alt="Customer">
+
+            <h3>Amit Das</h3>
+
+            <div class="stars">★★★★★</div>
+
+            <p>
+                Worth every penny. My family enjoyed the Darjeeling trip.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= RELATED TOURS ================= -->
+
+<section class="packages">
+
+    <div class="section-title">
+
+        <span>EXPLORE MORE</span>
+
+        <h2>Related Tour Packages</h2>
+
+    </div>
+
+    <div class="package-container">
+
+        <div class="package-card">
+
+            <img src="images/images/gangtok.jpg" alt="Gangtok">
+
+            <div class="package-content">
+
+                <h3>Gangtok Tour</h3>
+
+                <p>6 Days / 5 Nights</p>
+
+                <h4>₹15,999</h4>
+
+                <a href="gangtok.html" class="btn-small">
+                    View Details
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="package-card">
+
+            <img src="images/images/digha.jpg" alt="Digha">
+
+            <div class="package-content">
+
+                <h3>Digha Tour</h3>
+
+                <p>3 Days / 2 Nights</p>
+
+                <h4>₹7,999</h4>
+
+                <a href="digha.html" class="btn-small">
+                    View Details
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="package-card">
+
+            <img src="images/images/sundarban.jpg" alt="Sundarban">
+
+            <div class="package-content">
+
+                <h3>Sundarban Tour</h3>
+
+                <p>2 Days / 1 Night</p>
+
+                <h4>₹6,499</h4>
+
+                <a href="sundarban.html" class="btn-small">
+                    View Details
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
 
 <footer>
-<h3>Darjeeling Tourism</h3>
-<p>© 2026 Darjeeling Tourism. All Rights Reserved.</p>
+
+    <div class="footer-container">
+
+        <div class="footer-box">
+
+            <h2>Mahavir Tour & Travels</h2>
+
+            <p>
+                Making your travel dreams come true with affordable
+                and premium tour packages.
+            </p>
+
+        </div>
+
+        <div class="footer-box">
+
+            <h3>Quick Links</h3>
+
+            <ul>
+
+                <li><a href="index.html">Home</a></li>
+
+                <li><a href="about.html">About</a></li>
+
+                <li><a href="packages.html">Packages</a></li>
+
+                <li><a href="gallery.html">Gallery</a></li>
+
+                <li><a href="reviews.html">Reviews</a></li>
+
+                <li><a href="contact.html">Contact</a></li>
+
+            </ul>
+
+        </div>
+
+        <div class="footer-box">
+
+            <h3>Contact Us</h3>
+
+            <p>
+                <i class="fa-solid fa-phone"></i>
+                +91 7033493705
+            </p>
+
+            <p>
+                <i class="fa-solid fa-envelope"></i>
+                info@mahavirtravels.com
+            </p>
+
+            <p>
+                <i class="fa-solid fa-location-dot"></i>
+                Kolkata, India
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="copyright">
+
+        © 2026 Mahavir Tour & Travels. All Rights Reserved.
+
+    </div>
+
 </footer>
+
+<!-- ================= AOS ================= -->
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<script>
+AOS.init({
+    duration:1000,
+    once:true
+});
+</script>
+
+<script src="script.js"></script>
 
 </body>
 </html>
